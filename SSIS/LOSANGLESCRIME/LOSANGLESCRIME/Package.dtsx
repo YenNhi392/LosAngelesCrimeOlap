@@ -1,0 +1,1264 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="9/23/2026 10:29:23 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-JF048LV"
+  DTS:CreatorName="DESKTOP-JF048LV\traiotkhongcay"
+  DTS:DTSID="{4A62B3C3-E55A-463E-AEF9-88255801DC57}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionBuild="8"
+  DTS:VersionGUID="{6297E923-A202-4CDF-9736-9F0534A320DF}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[LosAngelesCrime]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{B5CAA6C1-6241-400C-8132-67478EA8DCA2}"
+      DTS:ObjectName="LosAngelesCrime">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="D:\HK5\OLAP\LosAngelesCrime.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DR_NO"
+              DTS:DTSID="{04ABF86D-A6A5-43C1-8081-77E74534E1C5}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Date Rptd"
+              DTS:DTSID="{82D63035-49E0-4BF6-B404-1A207AB8D8D7}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DATE OCC"
+              DTS:DTSID="{00C8D3DC-ED5D-414F-B7FB-FDDE7158D621}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TIME OCC"
+              DTS:DTSID="{8EB8E170-79D8-4356-89F4-99AF627A4606}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="AREA"
+              DTS:DTSID="{68B6843E-EFB9-47F1-95B2-7E74EEABDA71}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="AREA NAME"
+              DTS:DTSID="{6E7E1DB7-7089-455D-BA85-7FF8FF04D51E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Rpt Dist No"
+              DTS:DTSID="{F104DF18-496C-41D3-BE5C-AFF0E36F97C1}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Part 1-2"
+              DTS:DTSID="{0CB7E97C-0DA3-4C16-B8A5-971461FFA221}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Crm Cd"
+              DTS:DTSID="{F2E6E840-2640-4F20-8969-2C31E42040E9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Crm Cd Desc"
+              DTS:DTSID="{60AC28AB-F354-477B-A0D1-A90B04852D52}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Vict Age"
+              DTS:DTSID="{698BC268-2408-41FF-BB3D-A796F37C2911}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Vict Sex"
+              DTS:DTSID="{03FF9E1C-6B2E-405D-80C3-0DD616B52521}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Vict Descent"
+              DTS:DTSID="{33471CE1-B45D-41C9-BA01-D4A93BDACB15}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Premis Cd"
+              DTS:DTSID="{3FBA5300-3207-48FD-851E-D9373DD25E73}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Premis Desc"
+              DTS:DTSID="{9F889958-4224-4722-BC38-D6DF4890C737}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Weapon Used Cd"
+              DTS:DTSID="{A673E9B2-263C-4B9A-A346-BC94F3C865FD}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Weapon Desc"
+              DTS:DTSID="{F5BD13CA-0646-4C70-AAB5-9AF292EC436C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Status"
+              DTS:DTSID="{234DB0DA-36B8-4484-A659-05606604F3C7}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Status Desc"
+              DTS:DTSID="{95E2EA84-721D-4B1E-B775-D8002023B88A}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Crm Cd 2"
+              DTS:DTSID="{7533894B-611E-4EF9-B0A8-FFAC3ED043A3}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Crm Cd 3"
+              DTS:DTSID="{A21BF5B5-C35D-4100-92A7-902D2D376FF1}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Crm Cd 4"
+              DTS:DTSID="{58D980B2-ED4F-4F17-92AD-E638BDBD1D9C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="LOCATION"
+              DTS:DTSID="{D4763A81-232A-482C-B85C-6118E26C1CCD}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="LAT"
+              DTS:DTSID="{56F5D5CC-A21F-4792-AA6E-561CAC9B5587}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="LON"
+              DTS:DTSID="{8DA59490-B7CB-4F29-BED2-428A11ACDF0C}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\DIM_DATE"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{A67DB475-F082-40BF-A4A1-BACBB658FC4B}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DIM_DATE"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DIM_DATE\DC_DATEOCC"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="DC_DATEOCC"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DIM_DATE\DC_DATEOCC.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DIM_DATE\DC_DATEOCC.Inputs[Derived Column Input].Columns[DATE OCC]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="DATE OCC"
+                      lineageId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].Columns[DATE OCC]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DIM_DATE\DC_DATEOCC.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]"
+                      dataType="dbDate"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]"
+                      name="FULLDATE"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_DBDATE)#{Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].Columns[DATE OCC]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_DBDATE)[DATE OCC]</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DIM_DATE\DC_DATEOCC.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DIM_DATE\DC_DATE_RPTD"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="DC_DATE_RPTD"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DIM_DATE\DC_DATE_RPTD.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DIM_DATE\DC_DATE_RPTD.Inputs[Derived Column Input].Columns[Date Rptd]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Date Rptd"
+                      lineageId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].Columns[Date Rptd]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DIM_DATE\DC_DATE_RPTD.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DIM_DATE\DC_DATE_RPTD.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_DATE\DC_DATE_RPTD.Outputs[Derived Column Output].Columns[FULLDATE]"
+                      dataType="dbDate"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DIM_DATE\DC_DATE_RPTD.Outputs[Derived Column Output].Columns[FULLDATE]"
+                      name="FULLDATE"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_DBDATE)#{Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].Columns[Date Rptd]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_DBDATE)[Date Rptd]</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DIM_DATE\DC_DATE_RPTD.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DIM_DATE\DC_DATE_RPTD.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_DATE\DC_DATE_RPTD.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_DATE\DC_DATE_RPTD.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_DATE\DC_DATE_RPTD.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_DATE\DC_DATE_RPTD.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DIM_DATE\Derived Column"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Derived Column"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DIM_DATE\Derived Column.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DIM_DATE\Derived Column.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DIM_DATE\Derived Column.Inputs[Derived Column Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DIM_DATE\Derived Column.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DIM_DATE\Derived Column.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_DATE\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_DATE\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_DATE\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DIM_DATE\Derived Column 1"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Derived Column 1"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DIM_DATE\Derived Column 1.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DIM_DATE\Derived Column 1.Inputs[Derived Column Input].Columns[FULLDATE]"
+                      cachedDataType="dbDate"
+                      cachedName="FULLDATE"
+                      lineageId="Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DIM_DATE\Derived Column 1.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[DATEKEY]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[DATEKEY]"
+                      name="DATEKEY"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_I4)([YEAR](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) * 10000 + [MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) * 100 + [DAY](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}))</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_I4)(YEAR(FULLDATE) * 10000 + MONTH(FULLDATE) * 100 + DAY(FULLDATE))</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[DAYNUMBER]"
+                      dataType="ui1"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[DAYNUMBER]"
+                      name="DAYNUMBER"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_UI1)[DAY](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_UI1)DAY(FULLDATE)</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[MONTHNUMBER]"
+                      dataType="ui1"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[MONTHNUMBER]"
+                      name="MONTHNUMBER"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_UI1)[MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_UI1)MONTH(FULLDATE)</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[MONTHNAME]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      length="9"
+                      lineageId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[MONTHNAME]"
+                      name="MONTHNAME"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 1 ? "January" : [MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 2 ? "February" : [MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 3 ? "March" : [MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 4 ? "April" : [MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 5 ? "May" : [MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 6 ? "June" : [MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 7 ? "July" : [MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 8 ? "August" : [MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 9 ? "September" : [MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 10 ? "October" : [MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 11 ? "November" : "December"</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">MONTH(FULLDATE) == 1 ? "January" : MONTH(FULLDATE) == 2 ? "February" : MONTH(FULLDATE) == 3 ? "March" : MONTH(FULLDATE) == 4 ? "April" : MONTH(FULLDATE) == 5 ? "May" : MONTH(FULLDATE) == 6 ? "June" : MONTH(FULLDATE) == 7 ? "July" : MONTH(FULLDATE) == 8 ? "August" : MONTH(FULLDATE) == 9 ? "September" : MONTH(FULLDATE) == 10 ? "October" : MONTH(FULLDATE) == 11 ? "November" : "December"</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[QUARTERNUMBER]"
+                      dataType="ui1"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[QUARTERNUMBER]"
+                      name="QUARTERNUMBER"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_UI1)((([MONTH](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) - 1) / 3) + 1)</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_UI1)(((MONTH(FULLDATE) - 1) / 3) + 1)</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[YEARNUMBER]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[YEARNUMBER]"
+                      name="YEARNUMBER"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_I2)[YEAR](#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_I2)YEAR(FULLDATE)</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[WEEKNUMBER]"
+                      dataType="ui1"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[WEEKNUMBER]"
+                      name="WEEKNUMBER"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_UI1)[DATEPART]("week",#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_UI1)DATEPART("week",FULLDATE)</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[WEEKDAYNAME]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      length="9"
+                      lineageId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[WEEKDAYNAME]"
+                      name="WEEKDAYNAME"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[DATEPART]("weekday",#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 1 ? "Sunday" : [DATEPART]("weekday",#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 2 ? "Monday" : [DATEPART]("weekday",#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 3 ? "Tuesday" : [DATEPART]("weekday",#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 4 ? "Wednesday" : [DATEPART]("weekday",#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 5 ? "Thursday" : [DATEPART]("weekday",#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 6 ? "Friday" : "Saturday"</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">DATEPART("weekday",FULLDATE) == 1 ? "Sunday" : DATEPART("weekday",FULLDATE) == 2 ? "Monday" : DATEPART("weekday",FULLDATE) == 3 ? "Tuesday" : DATEPART("weekday",FULLDATE) == 4 ? "Wednesday" : DATEPART("weekday",FULLDATE) == 5 ? "Thursday" : DATEPART("weekday",FULLDATE) == 6 ? "Friday" : "Saturday"</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[ISWEEKEND]"
+                      dataType="bool"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Output].Columns[ISWEEKEND]"
+                      name="ISWEEKEND"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[DATEPART]("weekday",#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 1 || [DATEPART]("weekday",#{Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output].Columns[FULLDATE]}) == 7 ? (DT_BOOL)1 : (DT_BOOL)0</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">DATEPART("weekday",FULLDATE) == 1 || DATEPART("weekday",FULLDATE) == 7 ? (DT_BOOL)1 : (DT_BOOL)0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DIM_DATE\Derived Column 1.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_DATE\Derived Column 1.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DIM_DATE\Flat File Source"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Source"
+              localeId="1033"
+              name="Flat File Source"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether zero-length columns are treated as null."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DIM_DATE\Flat File Source.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[LosAngelesCrime]"
+                  connectionManagerRefId="Package.ConnectionManagers[LosAngelesCrime]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output]"
+                  name="Flat File Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].Columns[Date Rptd]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Date Rptd]"
+                      length="50"
+                      lineageId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].Columns[Date Rptd]"
+                      name="Date Rptd"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].Columns[DATE OCC]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DATE OCC]"
+                      length="50"
+                      lineageId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].Columns[DATE OCC]"
+                      name="DATE OCC"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DR_NO]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="DR_NO" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Date Rptd]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Date Rptd" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DATE OCC]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="DATE OCC" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[TIME OCC]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="TIME OCC" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[AREA]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="AREA" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[AREA NAME]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="AREA NAME" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Rpt Dist No]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Rpt Dist No" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Part 1-2]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Part 1-2" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Crm Cd]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Crm Cd" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Crm Cd Desc]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Crm Cd Desc" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Vict Age]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Vict Age" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Vict Sex]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Vict Sex" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Vict Descent]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Vict Descent" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Premis Cd]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Premis Cd" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Premis Desc]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Premis Desc" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Weapon Used Cd]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Weapon Used Cd" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Weapon Desc]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Weapon Desc" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Status]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Status" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Status Desc]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Status Desc" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Crm Cd 2]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Crm Cd 2" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Crm Cd 3]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Crm Cd 3" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Crm Cd 4]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Crm Cd 4" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[LOCATION]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="LOCATION" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[LAT]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="LAT" />
+                    <externalMetadataColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[LON]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="LON" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Error Output]"
+                  isErrorOut="true"
+                  name="Flat File Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      codePage="1252"
+                      dataType="text"
+                      description="Flat File Source Error Output Column"
+                      lineageId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      name="Flat File Source Error Output Column" />
+                    <outputColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DIM_DATE\Multicast"
+              componentClassID="Microsoft.Multicast"
+              contactInfo="Multicast;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Distributes every input row to every row in one or more outputs. For example, branch your data flow to make a copy of data so that some values can be masked before sharing with external partners."
+              name="Multicast">
+              <inputs>
+                <input
+                  refId="Package\DIM_DATE\Multicast.Inputs[Multicast Input 1]"
+                  name="Multicast Input 1">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DIM_DATE\Multicast.Outputs[Multicast Output 1]"
+                  deleteOutputOnPathDetached="true"
+                  name="Multicast Output 1"
+                  synchronousInputId="Package\DIM_DATE\Multicast.Inputs[Multicast Input 1]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DIM_DATE\Multicast.Outputs[Multicast Output 3]"
+                  deleteOutputOnPathDetached="true"
+                  name="Multicast Output 3"
+                  synchronousInputId="Package\DIM_DATE\Multicast.Inputs[Multicast Input 1]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DIM_DATE\Multicast.Outputs[Multicast Output 2]"
+                  dangling="true"
+                  deleteOutputOnPathDetached="true"
+                  name="Multicast Output 2"
+                  synchronousInputId="Package\DIM_DATE\Multicast.Inputs[Multicast Input 1]">
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DIM_DATE.Paths[Derived Column Output]"
+              endId="Package\DIM_DATE\Derived Column 1.Inputs[Derived Column Input]"
+              name="Derived Column Output"
+              startId="Package\DIM_DATE\DC_DATEOCC.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DIM_DATE.Paths[Flat File Source Output]"
+              endId="Package\DIM_DATE\Multicast.Inputs[Multicast Input 1]"
+              name="Flat File Source Output"
+              startId="Package\DIM_DATE\Flat File Source.Outputs[Flat File Source Output]" />
+            <path
+              refId="Package\DIM_DATE.Paths[Multicast Output 1]"
+              endId="Package\DIM_DATE\DC_DATEOCC.Inputs[Derived Column Input]"
+              name="Multicast Output 1"
+              startId="Package\DIM_DATE\Multicast.Outputs[Multicast Output 1]" />
+            <path
+              refId="Package\DIM_DATE.Paths[Multicast Output 3]"
+              endId="Package\DIM_DATE\DC_DATE_RPTD.Inputs[Derived Column Input]"
+              name="Multicast Output 3"
+              startId="Package\DIM_DATE\Multicast.Outputs[Multicast Output 3]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="133.333333333334,42"
+          Id="Package\DIM_DATE"
+          TopLeft="63.7499971501529,56.1052625418701" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\DIM_DATE">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="154.666666666667,42.6666666666667"
+          Id="Package\DIM_DATE\Flat File Source"
+          TopLeft="149.999995529652,58.999998241663" />
+        <NodeLayout
+          Size="121.333333333334,42.6666666666667"
+          Id="Package\DIM_DATE\Multicast"
+          TopLeft="121.999996364117,143.999995708466" />
+        <EdgeLayout
+          Id="Package\DIM_DATE.Paths[Flat File Source Output]"
+          TopLeft="227.333328862985,101.66666490833">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-44.6666658322017,42.333330800136"
+              Start="0,0"
+              End="-44.6666658322017,34.833330800136">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,17.166665400068" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,17.166665400068"
+                    Point2="0,21.166665400068"
+                    Point3="-4,21.166665400068" />
+                  <mssgle:LineSegment
+                    End="-40.6666658322017,21.166665400068" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-40.6666658322017,21.166665400068"
+                    Point2="-44.6666658322017,21.166665400068"
+                    Point3="-44.6666658322017,25.166665400068" />
+                  <mssgle:LineSegment
+                    End="-44.6666658322017,34.833330800136" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="153.333333333334,42.6666666666667"
+          Id="Package\DIM_DATE\DC_DATEOCC"
+          TopLeft="96.9999971091748,219.999993443489" />
+        <EdgeLayout
+          Id="Package\DIM_DATE.Paths[Multicast Output 1]"
+          TopLeft="182.666663030783,186.666662375132">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-8.999999254942,33.3333310683569"
+              Start="0,0"
+              End="-8.999999254942,25.8333310683569">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,12.6666655341784" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,12.6666655341784"
+                    Point2="0,16.6666655341784"
+                    Point3="-4,16.6666655341784" />
+                  <mssgle:LineSegment
+                    End="-4.999999254942,16.6666655341784" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-4.999999254942,16.6666655341784"
+                    Point2="-8.999999254942,16.6666655341784"
+                    Point3="-8.999999254942,20.6666655341784" />
+                  <mssgle:LineSegment
+                    End="-8.999999254942,25.8333310683569" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="165.333333333334,42.6666666666667"
+          Id="Package\DIM_DATE\Derived Column 1"
+          TopLeft="76.9999977052212,303.999990940094" />
+        <EdgeLayout
+          Id="Package\DIM_DATE.Paths[Derived Column Output]"
+          TopLeft="173.666663775841,262.666660110156">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-13.9999994039536,41.3333308299383"
+              Start="0,0"
+              End="-13.9999994039536,33.8333308299383">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,16.6666654149692" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,16.6666654149692"
+                    Point2="0,20.6666654149692"
+                    Point3="-4,20.6666654149692" />
+                  <mssgle:LineSegment
+                    End="-9.99999940395361,20.6666654149692" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-9.99999940395361,20.6666654149692"
+                    Point2="-13.9999994039536,20.6666654149692"
+                    Point3="-13.9999994039536,24.6666654149692" />
+                  <mssgle:LineSegment
+                    End="-13.9999994039536,33.8333308299383" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="164,42.6666666666667"
+          Id="Package\DIM_DATE\DC_DATE_RPTD"
+          TopLeft="358.499989315868,210.333327064912" />
+        <EdgeLayout
+          Id="Package\DIM_DATE.Paths[Multicast Output 3]"
+          TopLeft="201.555551919672,186.666662375132">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="238.944437396195,23.6666646897793"
+              Start="0,0"
+              End="238.944437396195,16.1666646897793">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,5.65148147869524" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,5.65148147869524"
+                    Point2="0,9.65148147869524"
+                    Point3="4,9.65148147869524" />
+                  <mssgle:LineSegment
+                    End="234.944437396195,9.65148147869524" />
+                  <mssgle:CubicBezierSegment
+                    Point1="234.944437396195,9.65148147869524"
+                    Point2="238.944437396195,9.65148147869524"
+                    Point3="238.944437396195,13.6514814786952" />
+                  <mssgle:LineSegment
+                    End="238.944437396195,16.1666646897793" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="156,42.6666666666667"
+          Id="Package\DIM_DATE\Derived Column"
+          TopLeft="344.999989718199,293.333324591319" />
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
